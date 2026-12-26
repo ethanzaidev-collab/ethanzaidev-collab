@@ -17,5 +17,3 @@ These are personal demo projects on synthetic data. No client data is used. Each
 | [billing-ops-agent](https://github.com/ethanzaidev-collab/billing-ops-agent) | LangGraph agent for billing tickets: refunds, double charges, plan changes, with human approval | 100 of 100 held-out tickets ended as they should; killed at 1,472 moments, it made every refund exactly once |
 
 **Stack:** Python, FastAPI, TypeScript, Next.js, React, PostgreSQL, n8n, MCP, Anthropic and OpenAI APIs.
-
-**Work with me:** [Upwork profile](https://www.upwork.com/freelancers/~0120391720d45fce70)
