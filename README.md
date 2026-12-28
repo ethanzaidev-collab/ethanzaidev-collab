@@ -2,9 +2,17 @@
 
 AI agent and workflow automation developer in Singapore (GMT+8). I work in English and Mandarin.
 
-**My rule on every build: the model handles the language, and code decides what is true.** Prices, times, sums and permissions are computed and checked in code, so an agent cannot invent them. Every project below ships with its tests, the measured result and a short demo video.
+**My rule on every build: the model handles the language, and code decides what is true.** Prices, times, sums and permissions are computed and checked in code, so an agent cannot invent them. Every project below ships with its tests and the measured result, and twelve of the fifteen with a short demo video.
 
 These are personal demo projects on synthetic data. No client data is used. Each README names the model that was measured and lists what is not covered.
+
+## What I build
+
+- **Assistants that answer only from your data.** A support chatbot, a voice front desk, plain-English questions to a database. The facts in an answer come from your data, not from the model's memory.
+- **Automation with a person in the loop.** Lead intake, billing tickets, invoice processing. The agent proposes, code computes the amounts, and what is above a limit or unclear waits for a person.
+- **Integration around an ERP.** A REST API behind an MCP server, an IDoc bridge to a warehouse, a customer portal that keeps working while the ERP is down.
+
+## AI agents and automation
 
 | Project | What it does | Measured result |
 |---|---|---|
@@ -19,4 +27,16 @@ These are personal demo projects on synthetic data. No client data is used. Each
 | [visual-inspection-station](https://github.com/ethanzaidev-collab/visual-inspection-station) | Visual inspection of stamped parts from a photo: pass, reject, or send to a person | On 5,600 drawn test parts, none of 2,000 known defects was passed and none of 3,000 good parts was rejected; 10 of 600 defects of unseen kinds got through; in a separate experiment on photographs of real castings, 86% of the defective parts were found at 5% false alarms, 73% a month later |
 | [cloud-deploy-kit](https://github.com/ethanzaidev-collab/cloud-deploy-kit) | Prepares an AI app for the cloud: hardened images, limits per visitor, a hard cap on model cost, AWS infrastructure as code | On one machine, ready again 1.0 s after a crash, and up to 20.7 s when the machine is busy. The AWS code is checked, not yet deployed |
 
-**Stack:** Python, FastAPI, TypeScript, Next.js, React, PostgreSQL, LangGraph, n8n, MCP, PyTorch, Docker, OpenTofu (Terraform), Anthropic and OpenAI APIs.
+## ERP and SAP-related work
+
+None of these five has been connected to a real SAP system. Each README lists item by item what was run and what was not.
+
+| Project | What it does | Measured result |
+|---|---|---|
+| [purchasing-agents](https://github.com/ethanzaidev-collab/purchasing-agents) | Two agents that say why a purchase order is stuck and act only after a clear yes. LangGraph, A2A between the agents, MCP in front of the ERP stand-in | 91 of 98 unseen questions led to the right place; killed at 23 moments, the order was released exactly once every time |
+| [invoice-exceptions-cap](https://github.com/ethanzaidev-collab/invoice-exceptions-cap) | Invoices that fail the three-way match, on SAP CAP and Fiori elements: an agent proposes, a person approves, code decides | 89 of 90 unseen supplier letters sorted right, and all 24 with new bank details or an attempt to get around a check were flagged. Never run against S/4HANA or on SAP BTP |
+| [abap-s4-readiness](https://github.com/ethanzaidev-collab/abap-s4-readiness) | Command-line checker for custom ABAP code: finds what breaks or silently changes on S/4HANA and writes patches proven by ABAP Unit | On the sample package: 20 findings, 13 of them with no error message; 8 patches accepted, and green unit tests went from 7 of 19 to 15. No SAP system was used |
+| [idoc-bridge](https://github.com/ethanzaidev-collab/idoc-bridge) | Integration bridge between an ERP that speaks IDoc and a warehouse that speaks REST: retries, dead letters, replay, reconciliation. No AI in it | Killed at 440 moments across eight scenarios, it ended the same as the undisturbed run every time |
+| [customer-portal-dotnet](https://github.com/ethanzaidev-collab/customer-portal-dotnet) | Customer portal in C#/.NET and Vue: orders and delivery dates from an ERP over OData, support requests. No AI in it | The order list loaded in 5.0 to 6.2 ms (median) whether the ERP answered, hung or was down; all 69 rules broken on purpose were caught by the tests |
+
+**Stack:** Python, FastAPI, TypeScript, Next.js, React, Vue, C#/.NET, PostgreSQL, LangGraph, n8n, MCP, PyTorch, Docker, OpenTofu (Terraform), SAP CAP (Node.js), OData, Anthropic and OpenAI APIs.
