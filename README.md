@@ -12,6 +12,12 @@ These are personal demo projects on synthetic data. No client data is used. Each
 - **Automation with a person in the loop.** Lead intake, billing tickets, invoice processing. The agent proposes, code computes the amounts, and what is above a limit or unclear waits for a person.
 - **Integration around an ERP.** A REST API behind an MCP server, an IDoc bridge to a warehouse, a customer portal that keeps working while the ERP is down.
 
+## Work with me
+
+I take on fixed-scope builds: an AI assistant or agent on your own data, an automation with a person's approval, an integration. I also take small website jobs: broken links, page titles and link previews, contact details, mobile display.
+
+Email: [ethan.z.ai.dev@gmail.com](mailto:ethan.z.ai.dev@gmail.com). I answer in English or Mandarin, from Singapore (GMT+8).
+
 ## AI agents and automation
 
 | Project | What it does | Measured result |
