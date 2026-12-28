@@ -1,6 +1,6 @@
 # Ethan Z.
 
-AI agent and workflow automation developer in Singapore (GMT+8). I work in English and Mandarin.
+AI agent and workflow automation developer in Singapore.
 
 **My rule on every build: the model handles the language, and code decides what is true.** Prices, times, sums and permissions are computed and checked in code, so an agent cannot invent them. Every project below ships with its tests and the measured result, and twelve of the fifteen with a short demo video.
 
@@ -16,7 +16,7 @@ These are personal demo projects on synthetic data. No client data is used. Each
 
 I take on fixed-scope builds: an AI assistant or agent on your own data, an automation with a person's approval, an integration. I also take small website jobs: broken links, page titles and link previews, contact details, mobile display.
 
-Email: [ethan.z.ai.dev@gmail.com](mailto:ethan.z.ai.dev@gmail.com). I answer in English or Mandarin, from Singapore (GMT+8).
+Email: [ethan.z.ai.dev@gmail.com](mailto:ethan.z.ai.dev@gmail.com)
 
 ## AI agents and automation
 
